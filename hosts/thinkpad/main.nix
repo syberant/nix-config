@@ -91,6 +91,12 @@
   # Fingerprint reader
   services.fprintd.enable = true;
 
+  # Power button
+  services.logind.settings.Login = {
+    HandlePowerKey = "suspend";
+    HandlePowerKeyLongPress = "poweroff";
+  };
+
   # Hibernate/sleep
   # Encrypted swap: https://unix.stackexchange.com/questions/529047/is-there-a-way-to-have-hibernate-and-encrypted-swap-on-nixos
 
