@@ -91,7 +91,7 @@ environment.systemPackages = [
     "cmus", # Music player
 
     # Utilities for UX
-    "alsa-utils",
+    "alsa-utils", # contains `alsamixer` TUI audio configuration
 
     # Utilities for CLI UX
     "lf",

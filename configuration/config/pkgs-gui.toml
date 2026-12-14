@@ -7,14 +7,15 @@ environment.systemPackages = [
   "maim",
   "pavucontrol",
 
+  "rnote", # drawing tablet note application
   "kdePackages.kcharselect",
-  "krita",
   "thunderbird",
   "seer",
 
   "kodi",
 
   # Misc.
+  "krita", # drawing application
   # "geogebra6",
   # "kicad", # pcb design
   # "freecad", " 3d printing design
